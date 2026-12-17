@@ -1,0 +1,34 @@
+{
+  "name": "teledrive",
+  "version": "1.0.0",
+  "description": "Telegram Cloud Drive",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build:telegram": "node build-telegram-browser.js",
+    "postinstall": "npm run build:telegram"
+  },
+  "dependencies": {
+    "big-integer": "^1.6.48",
+    "express": "^4.18.2",
+    "express-fileupload": "^1.4.3",
+    "telegram": "^2.26.21"
+  },
+  "devDependencies": {
+    "assert": "^2.1.0",
+    "buffer": "^6.0.3",
+    "constants-browserify": "^1.0.0",
+    "crypto-browserify": "^3.12.1",
+    "esbuild": "^0.28.2",
+    "events": "^3.3.0",
+    "net-browserify": "^0.2.4",
+    "os-browserify": "^0.3.0",
+    "path-browserify": "^1.0.1",
+    "process": "^0.11.10",
+    "stream-browserify": "^3.0.0",
+    "stream-http": "^3.2.0",
+    "timers-browserify": "^2.0.12",
+    "url": "^0.11.4",
+    "util": "^0.12.5"
+  }
+}
